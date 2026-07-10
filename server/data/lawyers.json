@@ -1,0 +1,10 @@
+{
+  "lawyers": [
+    { "id": "L001", "region": "北京", "phone": "13800000001", "status": "available", "name": "张律师" },
+    { "id": "L002", "region": "北京", "phone": "13800000002", "status": "busy", "name": "李律师" },
+    { "id": "L003", "region": "上海", "phone": "13800000003", "status": "available", "name": "王律师" },
+    { "id": "L004", "region": "广州", "phone": "13800000004", "status": "available", "name": "陈律师" },
+    { "id": "L005", "region": "上海", "phone": "13800000005", "status": "busy", "name": "刘律师" },
+    { "id": "L006", "region": "北京", "phone": "13800000006", "status": "available", "name": "赵律师" }
+  ]
+}

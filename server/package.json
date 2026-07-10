@@ -1,0 +1,19 @@
+{
+  "name": "baixiaotong-server",
+  "version": "1.0.0",
+  "description": "百小通律师联系平台 - 后端服务 (Express + ws)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "baixiaotong": "file:..",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "nanoid": "^5.0.7",
+    "ws": "^8.18.0"
+  }
+}
